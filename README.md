@@ -3,7 +3,7 @@
 ## Overview
 This project demonstrates how to use an **LDR (Light Dependent Resistor)** with an **Arduino Uno** to measure light intensity.
 
-![ghg]()
+![ghg](photoreses.png)
 
 The Arduino reads the analog value from the LDR circuit and sends the readings to the **Serial Monitor**.  
 This is a great beginner project for learning:
